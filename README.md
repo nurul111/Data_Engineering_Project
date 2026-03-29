@@ -232,7 +232,7 @@ To verify the pipeline execution, we have provided screenshots and examples of t
 **[View Executive Dashboard](docs/Grocery_Inventory_Pipeline_executive.png):** Visualizations built from the Gold aggregated tables.
 
 
-**[View AI ML Insights](docs/AI_Insights_Demand_Stockout_Risk.jpg):** Dual Random Forest model outputs mapping Predicted Demand vs. Stockout Risk.
+**[View AI ML Insights](docs/AI_Insights_Demand_Stockout_Risk.png):** Dual Random Forest model outputs mapping Predicted Demand vs. Stockout Risk.
 
 
 **[View API Output Evidence](example/Screenshot_API.png):** The successful JSON payload response captured by our external client simulator.
