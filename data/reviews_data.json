@@ -1,0 +1,2394 @@
+[
+  {
+    "Product_ID": "29-017-6255",
+    "Product_Name": "Bell Pepper",
+    "Review_Text": "Bad quality Bell Pepper. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-07-04",
+    "Customer_ID": "CUST517"
+  },
+  {
+    "Product_ID": "79-569-8856",
+    "Product_Name": "Vegetable Oil",
+    "Review_Text": "Love this Vegetable Oil. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-01-26",
+    "Customer_ID": "CUST920"
+  },
+  {
+    "Product_ID": "28-146-2641",
+    "Product_Name": "Parmesan Cheese",
+    "Review_Text": "Excellent Parmesan Cheese! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-07-05",
+    "Customer_ID": "CUST191"
+  },
+  {
+    "Product_ID": "11-581-9869",
+    "Product_Name": "Carrot",
+    "Review_Text": "Bad quality Carrot. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-04-27",
+    "Customer_ID": "CUST341"
+  },
+  {
+    "Product_ID": "13-202-4809",
+    "Product_Name": "Garlic",
+    "Review_Text": "Very good Garlic. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-08-15",
+    "Customer_ID": "CUST248"
+  },
+  {
+    "Product_ID": "70-145-2550",
+    "Product_Name": "Lemon",
+    "Review_Text": "Decent Lemon. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-10-25",
+    "Customer_ID": "CUST677"
+  },
+  {
+    "Product_ID": "10-626-8536",
+    "Product_Name": "Coconut Sugar",
+    "Review_Text": "Decent Coconut Sugar. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-02-21",
+    "Customer_ID": "CUST738"
+  },
+  {
+    "Product_ID": "42-879-9478",
+    "Product_Name": "Anchovies",
+    "Review_Text": "Excellent Anchovies! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-02-12",
+    "Customer_ID": "CUST539"
+  },
+  {
+    "Product_ID": "82-380-5378",
+    "Product_Name": "Cheese",
+    "Review_Text": "Average Cheese. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-07-17",
+    "Customer_ID": "CUST464"
+  },
+  {
+    "Product_ID": "23-265-8144",
+    "Product_Name": "Yogurt",
+    "Review_Text": "Yogurt arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-03-11",
+    "Customer_ID": "CUST463"
+  },
+  {
+    "Product_ID": "62-393-9939",
+    "Product_Name": "Cheddar Cheese",
+    "Review_Text": "Perfect Cheddar Cheese for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-05-21",
+    "Customer_ID": "CUST904"
+  },
+  {
+    "Product_ID": "90-343-9640",
+    "Product_Name": "Avocado Oil",
+    "Review_Text": "Excellent Avocado Oil! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-05-10",
+    "Customer_ID": "CUST117"
+  },
+  {
+    "Product_ID": "36-899-5324",
+    "Product_Name": "Orange",
+    "Review_Text": "Average Orange. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-10-12",
+    "Customer_ID": "CUST463"
+  },
+  {
+    "Product_ID": "41-538-3129",
+    "Product_Name": "Digestive Biscuit",
+    "Review_Text": "Decent Digestive Biscuit. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-06-14",
+    "Customer_ID": "CUST264"
+  },
+  {
+    "Product_ID": "47-843-8207",
+    "Product_Name": "Cauliflower",
+    "Review_Text": "Perfect Cauliflower for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-02-11",
+    "Customer_ID": "CUST223"
+  },
+  {
+    "Product_ID": "94-071-2261",
+    "Product_Name": "Pear",
+    "Review_Text": "Decent Pear. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-28",
+    "Customer_ID": "CUST613"
+  },
+  {
+    "Product_ID": "12-998-3882",
+    "Product_Name": "Egg (Turkey)",
+    "Review_Text": "Egg (Turkey) was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-07-14",
+    "Customer_ID": "CUST453"
+  },
+  {
+    "Product_ID": "36-127-4273",
+    "Product_Name": "Ricotta Cheese",
+    "Review_Text": "Ricotta Cheese was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-02-08",
+    "Customer_ID": "CUST702"
+  },
+  {
+    "Product_ID": "13-144-2169",
+    "Product_Name": "Eggplant",
+    "Review_Text": "Bad quality Eggplant. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-09-23",
+    "Customer_ID": "CUST144"
+  },
+  {
+    "Product_ID": "86-978-6666",
+    "Product_Name": "Whole Wheat Flour",
+    "Review_Text": "Love this Whole Wheat Flour. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-01-26",
+    "Customer_ID": "CUST714"
+  },
+  {
+    "Product_ID": "40-681-9981",
+    "Product_Name": "Arabica Coffee",
+    "Review_Text": "Arabica Coffee arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-10-06",
+    "Customer_ID": "CUST787"
+  },
+  {
+    "Product_ID": "13-962-6263",
+    "Product_Name": "Sweet Potato",
+    "Review_Text": "Average Sweet Potato. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-07-08",
+    "Customer_ID": "CUST176"
+  },
+  {
+    "Product_ID": "10-002-6494",
+    "Product_Name": "Mango",
+    "Review_Text": "Very good Mango. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-10-08",
+    "Customer_ID": "CUST762"
+  },
+  {
+    "Product_ID": "29-741-8132",
+    "Product_Name": "Kale",
+    "Review_Text": "Average Kale. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-04-29",
+    "Customer_ID": "CUST154"
+  },
+  {
+    "Product_ID": "30-806-3823",
+    "Product_Name": "Jasmine Rice",
+    "Review_Text": "Average Jasmine Rice. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-04-10",
+    "Customer_ID": "CUST124"
+  },
+  {
+    "Product_ID": "71-074-6292",
+    "Product_Name": "Sourdough Bread",
+    "Review_Text": "Bad quality Sourdough Bread. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-04-13",
+    "Customer_ID": "CUST364"
+  },
+  {
+    "Product_ID": "95-738-4658",
+    "Product_Name": "Green Coffee",
+    "Review_Text": "Perfect Green Coffee for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-05-12",
+    "Customer_ID": "CUST385"
+  },
+  {
+    "Product_ID": "55-154-4728",
+    "Product_Name": "Arabica Coffee",
+    "Review_Text": "Very good Arabica Coffee. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-10-11",
+    "Customer_ID": "CUST791"
+  },
+  {
+    "Product_ID": "46-255-3073",
+    "Product_Name": "Tilapia",
+    "Review_Text": "Love this Tilapia. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-03-16",
+    "Customer_ID": "CUST489"
+  },
+  {
+    "Product_ID": "95-640-0293",
+    "Product_Name": "Arborio Rice",
+    "Review_Text": "Arborio Rice arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-08-18",
+    "Customer_ID": "CUST202"
+  },
+  {
+    "Product_ID": "45-250-4679",
+    "Product_Name": "Bread Flour",
+    "Review_Text": "Bread Flour was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-10-01",
+    "Customer_ID": "CUST742"
+  },
+  {
+    "Product_ID": "03-833-3577",
+    "Product_Name": "Cucumber",
+    "Review_Text": "Cucumber arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-02-08",
+    "Customer_ID": "CUST259"
+  },
+  {
+    "Product_ID": "08-961-3009",
+    "Product_Name": "Cheese",
+    "Review_Text": "Excellent Cheese! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-03-07",
+    "Customer_ID": "CUST705"
+  },
+  {
+    "Product_ID": "20-405-4865",
+    "Product_Name": "Milk",
+    "Review_Text": "Very good Milk. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-01-01",
+    "Customer_ID": "CUST930"
+  },
+  {
+    "Product_ID": "49-377-9731",
+    "Product_Name": "Lime",
+    "Review_Text": "Excellent Lime! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-08-16",
+    "Customer_ID": "CUST882"
+  },
+  {
+    "Product_ID": "39-810-2042",
+    "Product_Name": "Rice Flour",
+    "Review_Text": "Rice Flour was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-07-24",
+    "Customer_ID": "CUST960"
+  },
+  {
+    "Product_ID": "53-805-9523",
+    "Product_Name": "Sourdough Bread",
+    "Review_Text": "Sourdough Bread arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-10-06",
+    "Customer_ID": "CUST350"
+  },
+  {
+    "Product_ID": "14-305-5348",
+    "Product_Name": "Cheese",
+    "Review_Text": "Excellent Cheese! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-09-01",
+    "Customer_ID": "CUST255"
+  },
+  {
+    "Product_ID": "51-459-5630",
+    "Product_Name": "Sour Cream",
+    "Review_Text": "Excellent Sour Cream! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-05-27",
+    "Customer_ID": "CUST481"
+  },
+  {
+    "Product_ID": "88-183-5781",
+    "Product_Name": "Whole Wheat Bread",
+    "Review_Text": "Excellent Whole Wheat Bread! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-10-06",
+    "Customer_ID": "CUST390"
+  },
+  {
+    "Product_ID": "41-735-9837",
+    "Product_Name": "Robusta Coffee",
+    "Review_Text": "Perfect Robusta Coffee for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-02-17",
+    "Customer_ID": "CUST662"
+  },
+  {
+    "Product_ID": "88-977-0175",
+    "Product_Name": "Chocolate Biscuit",
+    "Review_Text": "Decent Chocolate Biscuit. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-05-25",
+    "Customer_ID": "CUST630"
+  },
+  {
+    "Product_ID": "66-327-2821",
+    "Product_Name": "Palm Oil",
+    "Review_Text": "Bad quality Palm Oil. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-10-09",
+    "Customer_ID": "CUST759"
+  },
+  {
+    "Product_ID": "08-114-3922",
+    "Product_Name": "Anchovies",
+    "Review_Text": "Perfect Anchovies for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-01-07",
+    "Customer_ID": "CUST280"
+  },
+  {
+    "Product_ID": "95-090-2788",
+    "Product_Name": "Sesame Oil",
+    "Review_Text": "Excellent Sesame Oil! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-04-26",
+    "Customer_ID": "CUST406"
+  },
+  {
+    "Product_ID": "26-690-3784",
+    "Product_Name": "Lettuce",
+    "Review_Text": "Lettuce arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-06-24",
+    "Customer_ID": "CUST412"
+  },
+  {
+    "Product_ID": "46-753-8430",
+    "Product_Name": "Feta Cheese",
+    "Review_Text": "Love this Feta Cheese. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-08-05",
+    "Customer_ID": "CUST573"
+  },
+  {
+    "Product_ID": "15-905-7750",
+    "Product_Name": "Apricot",
+    "Review_Text": "Bad quality Apricot. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-02-09",
+    "Customer_ID": "CUST883"
+  },
+  {
+    "Product_ID": "11-891-8213",
+    "Product_Name": "Peanut Oil",
+    "Review_Text": "Perfect Peanut Oil for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-04-29",
+    "Customer_ID": "CUST268"
+  },
+  {
+    "Product_ID": "82-811-7988",
+    "Product_Name": "Olive Oil",
+    "Review_Text": "Olive Oil was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-10-14",
+    "Customer_ID": "CUST543"
+  },
+  {
+    "Product_ID": "31-746-4951",
+    "Product_Name": "Whole Wheat Flour",
+    "Review_Text": "Love this Whole Wheat Flour. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-10-15",
+    "Customer_ID": "CUST975"
+  },
+  {
+    "Product_ID": "97-300-7511",
+    "Product_Name": "Egg (Duck)",
+    "Review_Text": "Egg (Duck) was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-01-16",
+    "Customer_ID": "CUST797"
+  },
+  {
+    "Product_ID": "88-304-2855",
+    "Product_Name": "Pineapple",
+    "Review_Text": "Excellent Pineapple! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-07-18",
+    "Customer_ID": "CUST799"
+  },
+  {
+    "Product_ID": "53-008-2419",
+    "Product_Name": "Jasmine Rice",
+    "Review_Text": "Jasmine Rice was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-09-10",
+    "Customer_ID": "CUST927"
+  },
+  {
+    "Product_ID": "76-340-4432",
+    "Product_Name": "Cucumber",
+    "Review_Text": "Perfect Cucumber for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-10-26",
+    "Customer_ID": "CUST121"
+  },
+  {
+    "Product_ID": "26-010-9519",
+    "Product_Name": "Trout",
+    "Review_Text": "Love this Trout. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-09-23",
+    "Customer_ID": "CUST599"
+  },
+  {
+    "Product_ID": "08-940-8578",
+    "Product_Name": "Onion",
+    "Review_Text": "Excellent Onion! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-06-07",
+    "Customer_ID": "CUST825"
+  },
+  {
+    "Product_ID": "54-374-9986",
+    "Product_Name": "Cream",
+    "Review_Text": "Cream was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-06-30",
+    "Customer_ID": "CUST584"
+  },
+  {
+    "Product_ID": "67-625-9704",
+    "Product_Name": "Sardines",
+    "Review_Text": "Average Sardines. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-07-03",
+    "Customer_ID": "CUST963"
+  },
+  {
+    "Product_ID": "56-635-6764",
+    "Product_Name": "Sourdough Bread",
+    "Review_Text": "Excellent Sourdough Bread! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-06-20",
+    "Customer_ID": "CUST845"
+  },
+  {
+    "Product_ID": "10-445-0741",
+    "Product_Name": "Anchovies",
+    "Review_Text": "Love this Anchovies. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-05-15",
+    "Customer_ID": "CUST911"
+  },
+  {
+    "Product_ID": "76-584-4790",
+    "Product_Name": "Peanut Oil",
+    "Review_Text": "Very good Peanut Oil. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-08-31",
+    "Customer_ID": "CUST183"
+  },
+  {
+    "Product_ID": "57-437-1828",
+    "Product_Name": "Plum",
+    "Review_Text": "Bad quality Plum. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-01-27",
+    "Customer_ID": "CUST831"
+  },
+  {
+    "Product_ID": "62-777-6010",
+    "Product_Name": "Sushi Rice",
+    "Review_Text": "Sushi Rice was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-04-25",
+    "Customer_ID": "CUST467"
+  },
+  {
+    "Product_ID": "06-955-3428",
+    "Product_Name": "Black Rice",
+    "Review_Text": "Decent Black Rice. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-02-23",
+    "Customer_ID": "CUST613"
+  },
+  {
+    "Product_ID": "04-758-0410",
+    "Product_Name": "Wild Rice",
+    "Review_Text": "Decent Wild Rice. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-03",
+    "Customer_ID": "CUST916"
+  },
+  {
+    "Product_ID": "06-655-5498",
+    "Product_Name": "Wild Rice",
+    "Review_Text": "Love this Wild Rice. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-06-28",
+    "Customer_ID": "CUST861"
+  },
+  {
+    "Product_ID": "76-401-7083",
+    "Product_Name": "Pomegranate",
+    "Review_Text": "Bad quality Pomegranate. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-06-11",
+    "Customer_ID": "CUST354"
+  },
+  {
+    "Product_ID": "30-429-2162",
+    "Product_Name": "Black Rice",
+    "Review_Text": "Average Black Rice. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-05-21",
+    "Customer_ID": "CUST390"
+  },
+  {
+    "Product_ID": "49-730-0159",
+    "Product_Name": "Cream",
+    "Review_Text": "Bad quality Cream. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-09-23",
+    "Customer_ID": "CUST156"
+  },
+  {
+    "Product_ID": "31-745-6850",
+    "Product_Name": "Cabbage",
+    "Review_Text": "Excellent Cabbage! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-03-07",
+    "Customer_ID": "CUST969"
+  },
+  {
+    "Product_ID": "69-468-5468",
+    "Product_Name": "Sourdough Bread",
+    "Review_Text": "Excellent Sourdough Bread! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-06-19",
+    "Customer_ID": "CUST549"
+  },
+  {
+    "Product_ID": "68-636-4774",
+    "Product_Name": "Carrot",
+    "Review_Text": "Perfect Carrot for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-01-10",
+    "Customer_ID": "CUST209"
+  },
+  {
+    "Product_ID": "21-120-6238",
+    "Product_Name": "All-Purpose Flour",
+    "Review_Text": "Love this All-Purpose Flour. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-06-16",
+    "Customer_ID": "CUST426"
+  },
+  {
+    "Product_ID": "92-995-8689",
+    "Product_Name": "Cheddar Cheese",
+    "Review_Text": "Excellent Cheddar Cheese! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-08-02",
+    "Customer_ID": "CUST422"
+  },
+  {
+    "Product_ID": "15-045-8444",
+    "Product_Name": "Green Coffee",
+    "Review_Text": "Perfect Green Coffee for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-04-13",
+    "Customer_ID": "CUST300"
+  },
+  {
+    "Product_ID": "73-567-6194",
+    "Product_Name": "Whipped Cream",
+    "Review_Text": "Excellent Whipped Cream! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-04-23",
+    "Customer_ID": "CUST974"
+  },
+  {
+    "Product_ID": "48-242-8445",
+    "Product_Name": "Plum",
+    "Review_Text": "Average Plum. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-05-24",
+    "Customer_ID": "CUST331"
+  },
+  {
+    "Product_ID": "33-507-9886",
+    "Product_Name": "Pineapple",
+    "Review_Text": "Perfect Pineapple for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-07-02",
+    "Customer_ID": "CUST797"
+  },
+  {
+    "Product_ID": "80-025-6757",
+    "Product_Name": "Grapes",
+    "Review_Text": "Average Grapes. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-08-24",
+    "Customer_ID": "CUST597"
+  },
+  {
+    "Product_ID": "36-296-9609",
+    "Product_Name": "Sunflower Oil",
+    "Review_Text": "Love this Sunflower Oil. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-05-01",
+    "Customer_ID": "CUST512"
+  },
+  {
+    "Product_ID": "56-054-8664",
+    "Product_Name": "Lemon",
+    "Review_Text": "Perfect Lemon for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-07-23",
+    "Customer_ID": "CUST785"
+  },
+  {
+    "Product_ID": "64-478-4745",
+    "Product_Name": "Lemon",
+    "Review_Text": "Perfect Lemon for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-06-29",
+    "Customer_ID": "CUST959"
+  },
+  {
+    "Product_ID": "67-546-1568",
+    "Product_Name": "Peanut Oil",
+    "Review_Text": "Bad quality Peanut Oil. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-01-27",
+    "Customer_ID": "CUST712"
+  },
+  {
+    "Product_ID": "10-218-2680",
+    "Product_Name": "Egg (Turkey)",
+    "Review_Text": "Love this Egg (Turkey). Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-02-25",
+    "Customer_ID": "CUST159"
+  },
+  {
+    "Product_ID": "46-520-1819",
+    "Product_Name": "Short Grain Rice",
+    "Review_Text": "Love this Short Grain Rice. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-05-14",
+    "Customer_ID": "CUST915"
+  },
+  {
+    "Product_ID": "87-791-5803",
+    "Product_Name": "Tuna",
+    "Review_Text": "Very good Tuna. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-03-27",
+    "Customer_ID": "CUST399"
+  },
+  {
+    "Product_ID": "71-436-5841",
+    "Product_Name": "Cauliflower",
+    "Review_Text": "Very good Cauliflower. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-05-17",
+    "Customer_ID": "CUST507"
+  },
+  {
+    "Product_ID": "07-679-1199",
+    "Product_Name": "Onion",
+    "Review_Text": "Bad quality Onion. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-02-08",
+    "Customer_ID": "CUST273"
+  },
+  {
+    "Product_ID": "48-957-8596",
+    "Product_Name": "Banana",
+    "Review_Text": "Perfect Banana for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-01-19",
+    "Customer_ID": "CUST274"
+  },
+  {
+    "Product_ID": "20-325-1965",
+    "Product_Name": "Coconut",
+    "Review_Text": "Average Coconut. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-03-06",
+    "Customer_ID": "CUST710"
+  },
+  {
+    "Product_ID": "51-069-0489",
+    "Product_Name": "Bread Flour",
+    "Review_Text": "Bad quality Bread Flour. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-04-30",
+    "Customer_ID": "CUST616"
+  },
+  {
+    "Product_ID": "17-493-4579",
+    "Product_Name": "Almond Flour",
+    "Review_Text": "Almond Flour was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-05-14",
+    "Customer_ID": "CUST156"
+  },
+  {
+    "Product_ID": "46-622-3434",
+    "Product_Name": "Jasmine Rice",
+    "Review_Text": "Decent Jasmine Rice. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-31",
+    "Customer_ID": "CUST844"
+  },
+  {
+    "Product_ID": "05-899-1428",
+    "Product_Name": "Avocado Oil",
+    "Review_Text": "Decent Avocado Oil. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-04-25",
+    "Customer_ID": "CUST983"
+  },
+  {
+    "Product_ID": "60-632-8752",
+    "Product_Name": "Chocolate Biscuit",
+    "Review_Text": "Love this Chocolate Biscuit. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-03-19",
+    "Customer_ID": "CUST242"
+  },
+  {
+    "Product_ID": "65-854-9364",
+    "Product_Name": "Black Rice",
+    "Review_Text": "Black Rice was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-05-30",
+    "Customer_ID": "CUST870"
+  },
+  {
+    "Product_ID": "66-268-8345",
+    "Product_Name": "Greek Yogurt",
+    "Review_Text": "Greek Yogurt was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-03-18",
+    "Customer_ID": "CUST503"
+  },
+  {
+    "Product_ID": "13-673-7016",
+    "Product_Name": "Peach",
+    "Review_Text": "Peach arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-04-17",
+    "Customer_ID": "CUST729"
+  },
+  {
+    "Product_ID": "20-054-3716",
+    "Product_Name": "Chocolate Biscuit",
+    "Review_Text": "Very good Chocolate Biscuit. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-04-17",
+    "Customer_ID": "CUST730"
+  },
+  {
+    "Product_ID": "11-073-0189",
+    "Product_Name": "Plum",
+    "Review_Text": "Very good Plum. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-06-15",
+    "Customer_ID": "CUST508"
+  },
+  {
+    "Product_ID": "40-793-7235",
+    "Product_Name": "Sour Cream",
+    "Review_Text": "Excellent Sour Cream! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-01-29",
+    "Customer_ID": "CUST170"
+  },
+  {
+    "Product_ID": "56-894-3733",
+    "Product_Name": "Yogurt",
+    "Review_Text": "Yogurt was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-07-18",
+    "Customer_ID": "CUST725"
+  },
+  {
+    "Product_ID": "83-117-7658",
+    "Product_Name": "Asparagus",
+    "Review_Text": "Excellent Asparagus! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-09-16",
+    "Customer_ID": "CUST269"
+  },
+  {
+    "Product_ID": "72-989-2512",
+    "Product_Name": "Mushrooms",
+    "Review_Text": "Decent Mushrooms. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-04",
+    "Customer_ID": "CUST764"
+  },
+  {
+    "Product_ID": "58-229-1358",
+    "Product_Name": "Cream",
+    "Review_Text": "Bad quality Cream. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-09-27",
+    "Customer_ID": "CUST774"
+  },
+  {
+    "Product_ID": "28-275-5901",
+    "Product_Name": "Anchovies",
+    "Review_Text": "Average Anchovies. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-07-20",
+    "Customer_ID": "CUST638"
+  },
+  {
+    "Product_ID": "85-806-8672",
+    "Product_Name": "Black Tea",
+    "Review_Text": "Perfect Black Tea for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-08-23",
+    "Customer_ID": "CUST474"
+  },
+  {
+    "Product_ID": "65-718-0492",
+    "Product_Name": "Olive Oil",
+    "Review_Text": "Olive Oil arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-05-14",
+    "Customer_ID": "CUST812"
+  },
+  {
+    "Product_ID": "86-482-6451",
+    "Product_Name": "White Tea",
+    "Review_Text": "Very good White Tea. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-06-01",
+    "Customer_ID": "CUST128"
+  },
+  {
+    "Product_ID": "48-289-0604",
+    "Product_Name": "Vegetable Oil",
+    "Review_Text": "Decent Vegetable Oil. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-03-17",
+    "Customer_ID": "CUST321"
+  },
+  {
+    "Product_ID": "21-809-7115",
+    "Product_Name": "White Rice",
+    "Review_Text": "Decent White Rice. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-09-15",
+    "Customer_ID": "CUST360"
+  },
+  {
+    "Product_ID": "84-269-9130",
+    "Product_Name": "Long Grain Rice",
+    "Review_Text": "Long Grain Rice arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-10-18",
+    "Customer_ID": "CUST191"
+  },
+  {
+    "Product_ID": "54-758-4622",
+    "Product_Name": "Chocolate Biscuit",
+    "Review_Text": "Decent Chocolate Biscuit. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-02-24",
+    "Customer_ID": "CUST151"
+  },
+  {
+    "Product_ID": "65-867-4029",
+    "Product_Name": "Peach",
+    "Review_Text": "Average Peach. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-06-16",
+    "Customer_ID": "CUST773"
+  },
+  {
+    "Product_ID": "24-310-9184",
+    "Product_Name": "Rye Bread",
+    "Review_Text": "Average Rye Bread. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-10-18",
+    "Customer_ID": "CUST614"
+  },
+  {
+    "Product_ID": "53-930-2215",
+    "Product_Name": "Egg (Goose)",
+    "Review_Text": "Decent Egg (Goose). Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-15",
+    "Customer_ID": "CUST810"
+  },
+  {
+    "Product_ID": "94-598-3383",
+    "Product_Name": "Brown Rice",
+    "Review_Text": "Bad quality Brown Rice. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-05-26",
+    "Customer_ID": "CUST668"
+  },
+  {
+    "Product_ID": "83-625-3618",
+    "Product_Name": "Asparagus",
+    "Review_Text": "Bad quality Asparagus. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-09-04",
+    "Customer_ID": "CUST277"
+  },
+  {
+    "Product_ID": "13-844-2178",
+    "Product_Name": "Sardines",
+    "Review_Text": "Decent Sardines. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-20",
+    "Customer_ID": "CUST444"
+  },
+  {
+    "Product_ID": "05-184-4175",
+    "Product_Name": "Black Coffee",
+    "Review_Text": "Black Coffee was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-10-05",
+    "Customer_ID": "CUST709"
+  },
+  {
+    "Product_ID": "89-335-0155",
+    "Product_Name": "Brown Rice",
+    "Review_Text": "Very good Brown Rice. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-04-21",
+    "Customer_ID": "CUST320"
+  },
+  {
+    "Product_ID": "38-417-4656",
+    "Product_Name": "White Sugar",
+    "Review_Text": "White Sugar was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-02-03",
+    "Customer_ID": "CUST411"
+  },
+  {
+    "Product_ID": "74-305-1263",
+    "Product_Name": "Green Coffee",
+    "Review_Text": "Average Green Coffee. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-04-14",
+    "Customer_ID": "CUST790"
+  },
+  {
+    "Product_ID": "02-508-3777",
+    "Product_Name": "Egg (Quail)",
+    "Review_Text": "Average Egg (Quail). Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-06-15",
+    "Customer_ID": "CUST207"
+  },
+  {
+    "Product_ID": "79-136-9840",
+    "Product_Name": "Herbal Tea",
+    "Review_Text": "Perfect Herbal Tea for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-10-08",
+    "Customer_ID": "CUST247"
+  },
+  {
+    "Product_ID": "35-299-0889",
+    "Product_Name": "Coconut Oil",
+    "Review_Text": "Perfect Coconut Oil for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-08-05",
+    "Customer_ID": "CUST943"
+  },
+  {
+    "Product_ID": "41-594-5069",
+    "Product_Name": "Egg (Duck)",
+    "Review_Text": "Bad quality Egg (Duck). Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-04-26",
+    "Customer_ID": "CUST602"
+  },
+  {
+    "Product_ID": "83-553-9523",
+    "Product_Name": "Buttermilk",
+    "Review_Text": "Love this Buttermilk. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-05-06",
+    "Customer_ID": "CUST591"
+  },
+  {
+    "Product_ID": "44-112-3331",
+    "Product_Name": "Tuna",
+    "Review_Text": "Average Tuna. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-10-16",
+    "Customer_ID": "CUST907"
+  },
+  {
+    "Product_ID": "93-198-5984",
+    "Product_Name": "Mango",
+    "Review_Text": "Mango was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-05-13",
+    "Customer_ID": "CUST831"
+  },
+  {
+    "Product_ID": "73-874-7534",
+    "Product_Name": "Pomegranate",
+    "Review_Text": "Pomegranate was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-06-27",
+    "Customer_ID": "CUST742"
+  },
+  {
+    "Product_ID": "18-107-7886",
+    "Product_Name": "Evaporated Milk",
+    "Review_Text": "Very good Evaporated Milk. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-07-07",
+    "Customer_ID": "CUST387"
+  },
+  {
+    "Product_ID": "63-956-0739",
+    "Product_Name": "Robusta Coffee",
+    "Review_Text": "Robusta Coffee was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-02-22",
+    "Customer_ID": "CUST942"
+  },
+  {
+    "Product_ID": "26-177-5690",
+    "Product_Name": "Cucumber",
+    "Review_Text": "Love this Cucumber. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-09-17",
+    "Customer_ID": "CUST373"
+  },
+  {
+    "Product_ID": "47-749-3277",
+    "Product_Name": "Powdered Sugar",
+    "Review_Text": "Perfect Powdered Sugar for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-04-28",
+    "Customer_ID": "CUST744"
+  },
+  {
+    "Product_ID": "57-763-5501",
+    "Product_Name": "Cod",
+    "Review_Text": "Decent Cod. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-09-12",
+    "Customer_ID": "CUST580"
+  },
+  {
+    "Product_ID": "90-230-9767",
+    "Product_Name": "Long Grain Rice",
+    "Review_Text": "Long Grain Rice was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-02-06",
+    "Customer_ID": "CUST495"
+  },
+  {
+    "Product_ID": "19-214-5762",
+    "Product_Name": "Pear",
+    "Review_Text": "Average Pear. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-03-01",
+    "Customer_ID": "CUST335"
+  },
+  {
+    "Product_ID": "74-642-2435",
+    "Product_Name": "Cauliflower",
+    "Review_Text": "Average Cauliflower. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-05-20",
+    "Customer_ID": "CUST102"
+  },
+  {
+    "Product_ID": "47-221-3391",
+    "Product_Name": "Black Coffee",
+    "Review_Text": "Excellent Black Coffee! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-04-13",
+    "Customer_ID": "CUST538"
+  },
+  {
+    "Product_ID": "87-104-0187",
+    "Product_Name": "Whole Wheat Flour",
+    "Review_Text": "Decent Whole Wheat Flour. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-01-25",
+    "Customer_ID": "CUST909"
+  },
+  {
+    "Product_ID": "87-272-6544",
+    "Product_Name": "Egg (Goose)",
+    "Review_Text": "Love this Egg (Goose). Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-03-15",
+    "Customer_ID": "CUST323"
+  },
+  {
+    "Product_ID": "06-340-6856",
+    "Product_Name": "Wild Rice",
+    "Review_Text": "Average Wild Rice. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-07-06",
+    "Customer_ID": "CUST311"
+  },
+  {
+    "Product_ID": "80-020-8041",
+    "Product_Name": "Black Rice",
+    "Review_Text": "Very good Black Rice. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-09-20",
+    "Customer_ID": "CUST238"
+  },
+  {
+    "Product_ID": "48-461-3742",
+    "Product_Name": "Kiwi",
+    "Review_Text": "Very good Kiwi. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-10-13",
+    "Customer_ID": "CUST485"
+  },
+  {
+    "Product_ID": "78-362-8578",
+    "Product_Name": "Lemon",
+    "Review_Text": "Love this Lemon. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-01-11",
+    "Customer_ID": "CUST686"
+  },
+  {
+    "Product_ID": "60-550-4771",
+    "Product_Name": "Haddock",
+    "Review_Text": "Very good Haddock. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-09-05",
+    "Customer_ID": "CUST153"
+  },
+  {
+    "Product_ID": "11-155-7826",
+    "Product_Name": "Arabica Coffee",
+    "Review_Text": "Perfect Arabica Coffee for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-01-23",
+    "Customer_ID": "CUST801"
+  },
+  {
+    "Product_ID": "42-907-6946",
+    "Product_Name": "Coconut Oil",
+    "Review_Text": "Decent Coconut Oil. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-01-11",
+    "Customer_ID": "CUST811"
+  },
+  {
+    "Product_ID": "99-048-8310",
+    "Product_Name": "Tomato",
+    "Review_Text": "Tomato was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-07-22",
+    "Customer_ID": "CUST460"
+  },
+  {
+    "Product_ID": "85-440-3667",
+    "Product_Name": "Gouda Cheese",
+    "Review_Text": "Excellent Gouda Cheese! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-05-04",
+    "Customer_ID": "CUST230"
+  },
+  {
+    "Product_ID": "93-571-7294",
+    "Product_Name": "Sushi Rice",
+    "Review_Text": "Love this Sushi Rice. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-08-14",
+    "Customer_ID": "CUST134"
+  },
+  {
+    "Product_ID": "82-977-7752",
+    "Product_Name": "Spinach",
+    "Review_Text": "Love this Spinach. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-10-11",
+    "Customer_ID": "CUST600"
+  },
+  {
+    "Product_ID": "76-476-9996",
+    "Product_Name": "Chocolate Biscuit",
+    "Review_Text": "Average Chocolate Biscuit. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-03-02",
+    "Customer_ID": "CUST465"
+  },
+  {
+    "Product_ID": "50-679-2072",
+    "Product_Name": "Canola Oil",
+    "Review_Text": "Perfect Canola Oil for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-07-13",
+    "Customer_ID": "CUST676"
+  },
+  {
+    "Product_ID": "50-329-3145",
+    "Product_Name": "Milk",
+    "Review_Text": "Milk was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-08-14",
+    "Customer_ID": "CUST767"
+  },
+  {
+    "Product_ID": "52-392-5312",
+    "Product_Name": "All-Purpose Flour",
+    "Review_Text": "Bad quality All-Purpose Flour. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-07-19",
+    "Customer_ID": "CUST369"
+  },
+  {
+    "Product_ID": "47-663-5703",
+    "Product_Name": "Basmati Rice",
+    "Review_Text": "Decent Basmati Rice. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-01-05",
+    "Customer_ID": "CUST319"
+  },
+  {
+    "Product_ID": "58-122-2282",
+    "Product_Name": "Black Tea",
+    "Review_Text": "Love this Black Tea. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-08-17",
+    "Customer_ID": "CUST160"
+  },
+  {
+    "Product_ID": "84-151-2114",
+    "Product_Name": "Brown Rice",
+    "Review_Text": "Bad quality Brown Rice. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-05-31",
+    "Customer_ID": "CUST881"
+  },
+  {
+    "Product_ID": "93-682-2069",
+    "Product_Name": "Lime",
+    "Review_Text": "Decent Lime. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-05-07",
+    "Customer_ID": "CUST180"
+  },
+  {
+    "Product_ID": "48-789-9187",
+    "Product_Name": "Peach",
+    "Review_Text": "Very good Peach. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-05-31",
+    "Customer_ID": "CUST559"
+  },
+  {
+    "Product_ID": "85-806-0613",
+    "Product_Name": "Oatmeal Biscuit",
+    "Review_Text": "Bad quality Oatmeal Biscuit. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-04-08",
+    "Customer_ID": "CUST952"
+  },
+  {
+    "Product_ID": "19-244-9890",
+    "Product_Name": "Herbal Tea",
+    "Review_Text": "Very good Herbal Tea. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-06-11",
+    "Customer_ID": "CUST720"
+  },
+  {
+    "Product_ID": "60-285-3783",
+    "Product_Name": "Mushrooms",
+    "Review_Text": "Very good Mushrooms. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-01-25",
+    "Customer_ID": "CUST100"
+  },
+  {
+    "Product_ID": "34-547-0827",
+    "Product_Name": "White Rice",
+    "Review_Text": "Bad quality White Rice. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-08-06",
+    "Customer_ID": "CUST734"
+  },
+  {
+    "Product_ID": "06-731-2162",
+    "Product_Name": "Lemon",
+    "Review_Text": "Excellent Lemon! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-07-01",
+    "Customer_ID": "CUST826"
+  },
+  {
+    "Product_ID": "48-193-1199",
+    "Product_Name": "Canola Oil",
+    "Review_Text": "Bad quality Canola Oil. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-03-02",
+    "Customer_ID": "CUST774"
+  },
+  {
+    "Product_ID": "40-003-7322",
+    "Product_Name": "White Sugar",
+    "Review_Text": "Bad quality White Sugar. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-09-23",
+    "Customer_ID": "CUST536"
+  },
+  {
+    "Product_ID": "91-417-0366",
+    "Product_Name": "Grapes",
+    "Review_Text": "Bad quality Grapes. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-08-29",
+    "Customer_ID": "CUST663"
+  },
+  {
+    "Product_ID": "24-571-1080",
+    "Product_Name": "Kale",
+    "Review_Text": "Bad quality Kale. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-05-06",
+    "Customer_ID": "CUST521"
+  },
+  {
+    "Product_ID": "22-083-3347",
+    "Product_Name": "Long Grain Rice",
+    "Review_Text": "Decent Long Grain Rice. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-30",
+    "Customer_ID": "CUST363"
+  },
+  {
+    "Product_ID": "09-101-1740",
+    "Product_Name": "Sushi Rice",
+    "Review_Text": "Decent Sushi Rice. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-04-03",
+    "Customer_ID": "CUST126"
+  },
+  {
+    "Product_ID": "17-274-6898",
+    "Product_Name": "Whole Wheat Bread",
+    "Review_Text": "Perfect Whole Wheat Bread for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-01-02",
+    "Customer_ID": "CUST314"
+  },
+  {
+    "Product_ID": "38-655-2312",
+    "Product_Name": "Kale",
+    "Review_Text": "Average Kale. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-01-18",
+    "Customer_ID": "CUST685"
+  },
+  {
+    "Product_ID": "60-327-4114",
+    "Product_Name": "Egg (Turkey)",
+    "Review_Text": "Bad quality Egg (Turkey). Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-05-28",
+    "Customer_ID": "CUST730"
+  },
+  {
+    "Product_ID": "54-281-3746",
+    "Product_Name": "Green Beans",
+    "Review_Text": "Perfect Green Beans for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-06-30",
+    "Customer_ID": "CUST695"
+  },
+  {
+    "Product_ID": "25-349-7974",
+    "Product_Name": "Spinach",
+    "Review_Text": "Spinach was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-05-17",
+    "Customer_ID": "CUST619"
+  },
+  {
+    "Product_ID": "16-380-0753",
+    "Product_Name": "Apricot",
+    "Review_Text": "Love this Apricot. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-06-10",
+    "Customer_ID": "CUST262"
+  },
+  {
+    "Product_ID": "38-049-9319",
+    "Product_Name": "Oatmeal Biscuit",
+    "Review_Text": "Oatmeal Biscuit arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-10-15",
+    "Customer_ID": "CUST924"
+  },
+  {
+    "Product_ID": "50-329-3360",
+    "Product_Name": "Wild Rice",
+    "Review_Text": "Perfect Wild Rice for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-09-08",
+    "Customer_ID": "CUST648"
+  },
+  {
+    "Product_ID": "19-610-2236",
+    "Product_Name": "Whole Wheat Bread",
+    "Review_Text": "Whole Wheat Bread was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-10-05",
+    "Customer_ID": "CUST367"
+  },
+  {
+    "Product_ID": "46-632-8420",
+    "Product_Name": "Whipped Cream",
+    "Review_Text": "Average Whipped Cream. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-07-25",
+    "Customer_ID": "CUST342"
+  },
+  {
+    "Product_ID": "14-836-2894",
+    "Product_Name": "Apple",
+    "Review_Text": "Love this Apple. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-05-27",
+    "Customer_ID": "CUST232"
+  },
+  {
+    "Product_ID": "08-196-2703",
+    "Product_Name": "Peas",
+    "Review_Text": "Peas arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-10-05",
+    "Customer_ID": "CUST431"
+  },
+  {
+    "Product_ID": "87-097-5691",
+    "Product_Name": "Robusta Coffee",
+    "Review_Text": "Bad quality Robusta Coffee. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-09-01",
+    "Customer_ID": "CUST634"
+  },
+  {
+    "Product_ID": "04-453-5485",
+    "Product_Name": "Tomato",
+    "Review_Text": "Love this Tomato. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-07-30",
+    "Customer_ID": "CUST833"
+  },
+  {
+    "Product_ID": "82-678-8097",
+    "Product_Name": "Cottage Cheese",
+    "Review_Text": "Excellent Cottage Cheese! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-09-16",
+    "Customer_ID": "CUST933"
+  },
+  {
+    "Product_ID": "43-703-9939",
+    "Product_Name": "Pineapple",
+    "Review_Text": "Perfect Pineapple for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-07-22",
+    "Customer_ID": "CUST884"
+  },
+  {
+    "Product_ID": "28-433-8533",
+    "Product_Name": "Multigrain Bread",
+    "Review_Text": "Multigrain Bread was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-08-13",
+    "Customer_ID": "CUST804"
+  },
+  {
+    "Product_ID": "74-234-0628",
+    "Product_Name": "Almond Flour",
+    "Review_Text": "Almond Flour was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-03-10",
+    "Customer_ID": "CUST522"
+  },
+  {
+    "Product_ID": "02-888-9412",
+    "Product_Name": "Cauliflower",
+    "Review_Text": "Very good Cauliflower. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-07-15",
+    "Customer_ID": "CUST127"
+  },
+  {
+    "Product_ID": "80-658-6456",
+    "Product_Name": "Mango",
+    "Review_Text": "Very good Mango. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-03-07",
+    "Customer_ID": "CUST419"
+  },
+  {
+    "Product_ID": "70-587-1204",
+    "Product_Name": "Black Rice",
+    "Review_Text": "Bad quality Black Rice. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-01-06",
+    "Customer_ID": "CUST396"
+  },
+  {
+    "Product_ID": "88-951-9038",
+    "Product_Name": "Black Coffee",
+    "Review_Text": "Bad quality Black Coffee. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-05-26",
+    "Customer_ID": "CUST936"
+  },
+  {
+    "Product_ID": "45-317-9731",
+    "Product_Name": "Palm Oil",
+    "Review_Text": "Love this Palm Oil. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-06-21",
+    "Customer_ID": "CUST363"
+  },
+  {
+    "Product_ID": "63-874-9747",
+    "Product_Name": "Orange",
+    "Review_Text": "Very good Orange. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-09-28",
+    "Customer_ID": "CUST706"
+  },
+  {
+    "Product_ID": "44-546-5713",
+    "Product_Name": "Peach",
+    "Review_Text": "Decent Peach. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-05-23",
+    "Customer_ID": "CUST705"
+  },
+  {
+    "Product_ID": "23-070-2433",
+    "Product_Name": "Powdered Sugar",
+    "Review_Text": "Average Powdered Sugar. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-05-07",
+    "Customer_ID": "CUST965"
+  },
+  {
+    "Product_ID": "91-257-3672",
+    "Product_Name": "Tilapia",
+    "Review_Text": "Perfect Tilapia for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-04-01",
+    "Customer_ID": "CUST759"
+  },
+  {
+    "Product_ID": "69-561-2496",
+    "Product_Name": "Banana",
+    "Review_Text": "Very good Banana. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-05-05",
+    "Customer_ID": "CUST408"
+  },
+  {
+    "Product_ID": "87-013-6488",
+    "Product_Name": "Sushi Rice",
+    "Review_Text": "Sushi Rice arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-08-21",
+    "Customer_ID": "CUST920"
+  },
+  {
+    "Product_ID": "31-969-4614",
+    "Product_Name": "Arabica Coffee",
+    "Review_Text": "Average Arabica Coffee. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-08-01",
+    "Customer_ID": "CUST474"
+  },
+  {
+    "Product_ID": "96-209-1739",
+    "Product_Name": "Evaporated Milk",
+    "Review_Text": "Love this Evaporated Milk. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-06-19",
+    "Customer_ID": "CUST667"
+  },
+  {
+    "Product_ID": "20-022-3173",
+    "Product_Name": "Bread Flour",
+    "Review_Text": "Very good Bread Flour. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-02-06",
+    "Customer_ID": "CUST954"
+  },
+  {
+    "Product_ID": "44-552-3909",
+    "Product_Name": "Pear",
+    "Review_Text": "Average Pear. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-04-02",
+    "Customer_ID": "CUST853"
+  },
+  {
+    "Product_ID": "40-902-1995",
+    "Product_Name": "Asparagus",
+    "Review_Text": "Decent Asparagus. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-10-04",
+    "Customer_ID": "CUST932"
+  },
+  {
+    "Product_ID": "07-846-4804",
+    "Product_Name": "Jasmine Rice",
+    "Review_Text": "Jasmine Rice arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-02-14",
+    "Customer_ID": "CUST691"
+  },
+  {
+    "Product_ID": "17-504-3699",
+    "Product_Name": "Sweet Potato",
+    "Review_Text": "Excellent Sweet Potato! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-06-24",
+    "Customer_ID": "CUST506"
+  },
+  {
+    "Product_ID": "55-522-8242",
+    "Product_Name": "Whipped Cream",
+    "Review_Text": "Whipped Cream was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-05-27",
+    "Customer_ID": "CUST717"
+  },
+  {
+    "Product_ID": "17-022-9721",
+    "Product_Name": "Apple",
+    "Review_Text": "Apple arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-04-03",
+    "Customer_ID": "CUST190"
+  },
+  {
+    "Product_ID": "03-940-0630",
+    "Product_Name": "Sunflower Oil",
+    "Review_Text": "Sunflower Oil arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-09-29",
+    "Customer_ID": "CUST147"
+  },
+  {
+    "Product_ID": "71-594-6552",
+    "Product_Name": "Long Grain Rice",
+    "Review_Text": "Long Grain Rice arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-04-10",
+    "Customer_ID": "CUST358"
+  },
+  {
+    "Product_ID": "20-225-3930",
+    "Product_Name": "White Tea",
+    "Review_Text": "Love this White Tea. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-09-10",
+    "Customer_ID": "CUST350"
+  },
+  {
+    "Product_ID": "53-151-5726",
+    "Product_Name": "Grapes",
+    "Review_Text": "Grapes arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-04-13",
+    "Customer_ID": "CUST639"
+  },
+  {
+    "Product_ID": "77-777-4536",
+    "Product_Name": "Basmati Rice",
+    "Review_Text": "Basmati Rice was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-01-13",
+    "Customer_ID": "CUST957"
+  },
+  {
+    "Product_ID": "07-834-3320",
+    "Product_Name": "Egg (Quail)",
+    "Review_Text": "Love this Egg (Quail). Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-05-15",
+    "Customer_ID": "CUST763"
+  },
+  {
+    "Product_ID": "51-761-6320",
+    "Product_Name": "Egg (Goose)",
+    "Review_Text": "Decent Egg (Goose). Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-01-07",
+    "Customer_ID": "CUST615"
+  },
+  {
+    "Product_ID": "34-291-4939",
+    "Product_Name": "Digestive Biscuit",
+    "Review_Text": "Excellent Digestive Biscuit! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-08-05",
+    "Customer_ID": "CUST101"
+  },
+  {
+    "Product_ID": "67-025-1245",
+    "Product_Name": "Cabbage",
+    "Review_Text": "Decent Cabbage. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-09-11",
+    "Customer_ID": "CUST970"
+  },
+  {
+    "Product_ID": "63-936-0145",
+    "Product_Name": "Plum",
+    "Review_Text": "Bad quality Plum. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-02-25",
+    "Customer_ID": "CUST753"
+  },
+  {
+    "Product_ID": "27-495-1912",
+    "Product_Name": "Potato",
+    "Review_Text": "Perfect Potato for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-01-24",
+    "Customer_ID": "CUST460"
+  },
+  {
+    "Product_ID": "47-554-5780",
+    "Product_Name": "Haddock",
+    "Review_Text": "Very good Haddock. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-06-30",
+    "Customer_ID": "CUST509"
+  },
+  {
+    "Product_ID": "21-013-3508",
+    "Product_Name": "Cabbage",
+    "Review_Text": "Very good Cabbage. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-03-22",
+    "Customer_ID": "CUST365"
+  },
+  {
+    "Product_ID": "39-913-2999",
+    "Product_Name": "Evaporated Milk",
+    "Review_Text": "Love this Evaporated Milk. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-03-09",
+    "Customer_ID": "CUST474"
+  },
+  {
+    "Product_ID": "82-395-5070",
+    "Product_Name": "Chocolate Biscuit",
+    "Review_Text": "Love this Chocolate Biscuit. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-01-10",
+    "Customer_ID": "CUST565"
+  },
+  {
+    "Product_ID": "62-100-2245",
+    "Product_Name": "Sourdough Bread",
+    "Review_Text": "Perfect Sourdough Bread for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-03-10",
+    "Customer_ID": "CUST925"
+  },
+  {
+    "Product_ID": "09-712-3630",
+    "Product_Name": "Grapes",
+    "Review_Text": "Grapes arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-04-17",
+    "Customer_ID": "CUST162"
+  },
+  {
+    "Product_ID": "25-010-9478",
+    "Product_Name": "Eggplant",
+    "Review_Text": "Eggplant arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-04-25",
+    "Customer_ID": "CUST688"
+  },
+  {
+    "Product_ID": "03-919-9890",
+    "Product_Name": "Halibut",
+    "Review_Text": "Decent Halibut. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-06-10",
+    "Customer_ID": "CUST337"
+  },
+  {
+    "Product_ID": "61-293-6327",
+    "Product_Name": "Salmon",
+    "Review_Text": "Very good Salmon. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-09-03",
+    "Customer_ID": "CUST367"
+  },
+  {
+    "Product_ID": "08-519-5579",
+    "Product_Name": "Broccoli",
+    "Review_Text": "Excellent Broccoli! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-09-27",
+    "Customer_ID": "CUST331"
+  },
+  {
+    "Product_ID": "00-366-9496",
+    "Product_Name": "Grapes",
+    "Review_Text": "Perfect Grapes for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-09-09",
+    "Customer_ID": "CUST387"
+  },
+  {
+    "Product_ID": "28-840-6096",
+    "Product_Name": "Pomegranate",
+    "Review_Text": "Pomegranate arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-01-15",
+    "Customer_ID": "CUST196"
+  },
+  {
+    "Product_ID": "04-542-3863",
+    "Product_Name": "Bread Flour",
+    "Review_Text": "Average Bread Flour. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-02-19",
+    "Customer_ID": "CUST417"
+  },
+  {
+    "Product_ID": "18-199-5799",
+    "Product_Name": "Cheddar Cheese",
+    "Review_Text": "Decent Cheddar Cheese. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-01-18",
+    "Customer_ID": "CUST332"
+  },
+  {
+    "Product_ID": "56-875-3717",
+    "Product_Name": "Brown Rice",
+    "Review_Text": "Bad quality Brown Rice. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-10-02",
+    "Customer_ID": "CUST529"
+  },
+  {
+    "Product_ID": "25-522-6043",
+    "Product_Name": "Gouda Cheese",
+    "Review_Text": "Decent Gouda Cheese. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-04-09",
+    "Customer_ID": "CUST966"
+  },
+  {
+    "Product_ID": "27-459-0724",
+    "Product_Name": "Feta Cheese",
+    "Review_Text": "Excellent Feta Cheese! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-01-08",
+    "Customer_ID": "CUST994"
+  },
+  {
+    "Product_ID": "75-080-4909",
+    "Product_Name": "Corn Oil",
+    "Review_Text": "Excellent Corn Oil! Fresh and high quality.",
+    "Rating": 5,
+    "Review_Date": "2024-08-02",
+    "Customer_ID": "CUST826"
+  },
+  {
+    "Product_ID": "07-970-9352",
+    "Product_Name": "Bell Pepper",
+    "Review_Text": "Bad quality Bell Pepper. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-09-25",
+    "Customer_ID": "CUST465"
+  },
+  {
+    "Product_ID": "26-134-9069",
+    "Product_Name": "Whipped Cream",
+    "Review_Text": "Perfect Whipped Cream for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-06-28",
+    "Customer_ID": "CUST655"
+  },
+  {
+    "Product_ID": "08-396-2704",
+    "Product_Name": "White Sugar",
+    "Review_Text": "Perfect White Sugar for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-10-20",
+    "Customer_ID": "CUST194"
+  },
+  {
+    "Product_ID": "24-975-4231",
+    "Product_Name": "Green Beans",
+    "Review_Text": "Green Beans arrived damaged or expired.",
+    "Rating": 1,
+    "Review_Date": "2024-08-26",
+    "Customer_ID": "CUST457"
+  },
+  {
+    "Product_ID": "28-197-9246",
+    "Product_Name": "Powdered Sugar",
+    "Review_Text": "Bad quality Powdered Sugar. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-08-20",
+    "Customer_ID": "CUST172"
+  },
+  {
+    "Product_ID": "77-013-1553",
+    "Product_Name": "Canola Oil",
+    "Review_Text": "Love this Canola Oil. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-04-11",
+    "Customer_ID": "CUST141"
+  },
+  {
+    "Product_ID": "83-716-2177",
+    "Product_Name": "Halibut",
+    "Review_Text": "Bad quality Halibut. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-07-05",
+    "Customer_ID": "CUST909"
+  },
+  {
+    "Product_ID": "55-164-7723",
+    "Product_Name": "Halibut",
+    "Review_Text": "Very good Halibut. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-06-05",
+    "Customer_ID": "CUST127"
+  },
+  {
+    "Product_ID": "22-778-3553",
+    "Product_Name": "Cheddar Cheese",
+    "Review_Text": "Average Cheddar Cheese. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-08-17",
+    "Customer_ID": "CUST786"
+  },
+  {
+    "Product_ID": "14-331-3739",
+    "Product_Name": "Avocado Oil",
+    "Review_Text": "Avocado Oil was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-04-12",
+    "Customer_ID": "CUST437"
+  },
+  {
+    "Product_ID": "47-578-4161",
+    "Product_Name": "Anchovies",
+    "Review_Text": "Decent Anchovies. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-05-24",
+    "Customer_ID": "CUST694"
+  },
+  {
+    "Product_ID": "59-857-6577",
+    "Product_Name": "Evaporated Milk",
+    "Review_Text": "Love this Evaporated Milk. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-04-30",
+    "Customer_ID": "CUST224"
+  },
+  {
+    "Product_ID": "02-559-8196",
+    "Product_Name": "Mango",
+    "Review_Text": "Perfect Mango for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-01-06",
+    "Customer_ID": "CUST859"
+  },
+  {
+    "Product_ID": "13-900-9016",
+    "Product_Name": "Bell Pepper",
+    "Review_Text": "Bell Pepper was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-04-05",
+    "Customer_ID": "CUST896"
+  },
+  {
+    "Product_ID": "15-144-9413",
+    "Product_Name": "Strawberries",
+    "Review_Text": "Average Strawberries. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-09-05",
+    "Customer_ID": "CUST805"
+  },
+  {
+    "Product_ID": "65-527-9488",
+    "Product_Name": "Grapes",
+    "Review_Text": "Bad quality Grapes. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-02-15",
+    "Customer_ID": "CUST676"
+  },
+  {
+    "Product_ID": "74-818-3306",
+    "Product_Name": "Spinach",
+    "Review_Text": "Decent Spinach. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-07-19",
+    "Customer_ID": "CUST412"
+  },
+  {
+    "Product_ID": "60-198-7050",
+    "Product_Name": "Green Tea",
+    "Review_Text": "Decent Green Tea. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-02-26",
+    "Customer_ID": "CUST710"
+  },
+  {
+    "Product_ID": "82-041-7211",
+    "Product_Name": "Swiss Cheese",
+    "Review_Text": "Swiss Cheese arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-01-23",
+    "Customer_ID": "CUST440"
+  },
+  {
+    "Product_ID": "17-002-4721",
+    "Product_Name": "Green Beans",
+    "Review_Text": "Love this Green Beans. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-09-04",
+    "Customer_ID": "CUST519"
+  },
+  {
+    "Product_ID": "74-404-0582",
+    "Product_Name": "Cherry",
+    "Review_Text": "Decent Cherry. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-03-18",
+    "Customer_ID": "CUST793"
+  },
+  {
+    "Product_ID": "73-561-2867",
+    "Product_Name": "Sourdough Bread",
+    "Review_Text": "Excellent Sourdough Bread! Fresh and high quality.",
+    "Rating": 4,
+    "Review_Date": "2024-06-09",
+    "Customer_ID": "CUST273"
+  },
+  {
+    "Product_ID": "45-194-4094",
+    "Product_Name": "Plum",
+    "Review_Text": "Bad quality Plum. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-05-01",
+    "Customer_ID": "CUST459"
+  },
+  {
+    "Product_ID": "92-362-3567",
+    "Product_Name": "Tomato",
+    "Review_Text": "Tomato was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-04-09",
+    "Customer_ID": "CUST192"
+  },
+  {
+    "Product_ID": "96-961-2193",
+    "Product_Name": "Jasmine Rice",
+    "Review_Text": "Jasmine Rice was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-06-12",
+    "Customer_ID": "CUST284"
+  },
+  {
+    "Product_ID": "92-652-3737",
+    "Product_Name": "Zucchini",
+    "Review_Text": "Zucchini was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-03-27",
+    "Customer_ID": "CUST981"
+  },
+  {
+    "Product_ID": "89-673-1543",
+    "Product_Name": "Digestive Biscuit",
+    "Review_Text": "Perfect Digestive Biscuit for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-01-21",
+    "Customer_ID": "CUST669"
+  },
+  {
+    "Product_ID": "70-815-4015",
+    "Product_Name": "Butter Biscuit",
+    "Review_Text": "Very good Butter Biscuit. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-08-19",
+    "Customer_ID": "CUST116"
+  },
+  {
+    "Product_ID": "90-737-0044",
+    "Product_Name": "Black Rice",
+    "Review_Text": "Black Rice was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-01-04",
+    "Customer_ID": "CUST796"
+  },
+  {
+    "Product_ID": "67-473-7093",
+    "Product_Name": "Black Tea",
+    "Review_Text": "Very good Black Tea. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-02-03",
+    "Customer_ID": "CUST565"
+  },
+  {
+    "Product_ID": "22-621-2774",
+    "Product_Name": "Strawberries",
+    "Review_Text": "Strawberries was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-04-26",
+    "Customer_ID": "CUST589"
+  },
+  {
+    "Product_ID": "15-240-6267",
+    "Product_Name": "Eggplant",
+    "Review_Text": "Eggplant was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-03-25",
+    "Customer_ID": "CUST676"
+  },
+  {
+    "Product_ID": "75-152-8731",
+    "Product_Name": "Pear",
+    "Review_Text": "Love this Pear. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-05-16",
+    "Customer_ID": "CUST835"
+  },
+  {
+    "Product_ID": "40-913-9772",
+    "Product_Name": "Egg (Chicken)",
+    "Review_Text": "Egg (Chicken) was not fresh. Disappointed.",
+    "Rating": 2,
+    "Review_Date": "2024-09-03",
+    "Customer_ID": "CUST848"
+  },
+  {
+    "Product_ID": "29-377-7040",
+    "Product_Name": "Short Grain Rice",
+    "Review_Text": "Perfect Short Grain Rice for my recipes.",
+    "Rating": 5,
+    "Review_Date": "2024-05-28",
+    "Customer_ID": "CUST904"
+  },
+  {
+    "Product_ID": "72-780-6006",
+    "Product_Name": "Sunflower Oil",
+    "Review_Text": "Bad quality Sunflower Oil. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-09-09",
+    "Customer_ID": "CUST730"
+  },
+  {
+    "Product_ID": "91-127-7489",
+    "Product_Name": "Orange",
+    "Review_Text": "Decent Orange. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-06-13",
+    "Customer_ID": "CUST795"
+  },
+  {
+    "Product_ID": "17-647-0503",
+    "Product_Name": "Cod",
+    "Review_Text": "Cod arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-01-25",
+    "Customer_ID": "CUST710"
+  },
+  {
+    "Product_ID": "91-848-0606",
+    "Product_Name": "Onion",
+    "Review_Text": "Very good Onion. Tastes great.",
+    "Rating": 5,
+    "Review_Date": "2024-09-09",
+    "Customer_ID": "CUST918"
+  },
+  {
+    "Product_ID": "11-745-3025",
+    "Product_Name": "Peach",
+    "Review_Text": "Peach arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-09-27",
+    "Customer_ID": "CUST194"
+  },
+  {
+    "Product_ID": "29-823-6004",
+    "Product_Name": "Zucchini",
+    "Review_Text": "Average Zucchini. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-09-22",
+    "Customer_ID": "CUST464"
+  },
+  {
+    "Product_ID": "21-718-6746",
+    "Product_Name": "Coconut",
+    "Review_Text": "Decent Coconut. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-01-15",
+    "Customer_ID": "CUST618"
+  },
+  {
+    "Product_ID": "86-692-2312",
+    "Product_Name": "Avocado Oil",
+    "Review_Text": "Very good Avocado Oil. Tastes great.",
+    "Rating": 4,
+    "Review_Date": "2024-02-14",
+    "Customer_ID": "CUST578"
+  },
+  {
+    "Product_ID": "54-109-8062",
+    "Product_Name": "Sushi Rice",
+    "Review_Text": "Sushi Rice arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-10-11",
+    "Customer_ID": "CUST619"
+  },
+  {
+    "Product_ID": "74-943-9034",
+    "Product_Name": "White Bread",
+    "Review_Text": "Love this White Bread. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-08-31",
+    "Customer_ID": "CUST214"
+  },
+  {
+    "Product_ID": "71-300-2191",
+    "Product_Name": "Broccoli",
+    "Review_Text": "Decent Broccoli. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-08-19",
+    "Customer_ID": "CUST523"
+  },
+  {
+    "Product_ID": "65-145-9672",
+    "Product_Name": "Long Grain Rice",
+    "Review_Text": "Love this Long Grain Rice. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-07-15",
+    "Customer_ID": "CUST369"
+  },
+  {
+    "Product_ID": "93-966-7754",
+    "Product_Name": "Pineapple",
+    "Review_Text": "Bad quality Pineapple. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-01-09",
+    "Customer_ID": "CUST783"
+  },
+  {
+    "Product_ID": "27-216-9671",
+    "Product_Name": "Sesame Oil",
+    "Review_Text": "Love this Sesame Oil. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-05-16",
+    "Customer_ID": "CUST845"
+  },
+  {
+    "Product_ID": "44-538-3366",
+    "Product_Name": "Tuna",
+    "Review_Text": "Average Tuna. Good value for money.",
+    "Rating": 3,
+    "Review_Date": "2024-07-14",
+    "Customer_ID": "CUST865"
+  },
+  {
+    "Product_ID": "34-075-0371",
+    "Product_Name": "Watermelon",
+    "Review_Text": "Watermelon arrived damaged or expired.",
+    "Rating": 2,
+    "Review_Date": "2024-10-20",
+    "Customer_ID": "CUST917"
+  },
+  {
+    "Product_ID": "24-972-6969",
+    "Product_Name": "Cheese",
+    "Review_Text": "Perfect Cheese for my recipes.",
+    "Rating": 4,
+    "Review_Date": "2024-10-19",
+    "Customer_ID": "CUST204"
+  },
+  {
+    "Product_ID": "92-455-2959",
+    "Product_Name": "Robusta Coffee",
+    "Review_Text": "Decent Robusta Coffee. Nothing special but okay.",
+    "Rating": 3,
+    "Review_Date": "2024-09-17",
+    "Customer_ID": "CUST864"
+  },
+  {
+    "Product_ID": "58-182-6781",
+    "Product_Name": "Oatmeal Biscuit",
+    "Review_Text": "Bad quality Oatmeal Biscuit. Won't buy again.",
+    "Rating": 1,
+    "Review_Date": "2024-10-27",
+    "Customer_ID": "CUST422"
+  },
+  {
+    "Product_ID": "42-134-9798",
+    "Product_Name": "Canola Oil",
+    "Review_Text": "Love this Canola Oil. Will buy again.",
+    "Rating": 5,
+    "Review_Date": "2024-05-14",
+    "Customer_ID": "CUST745"
+  },
+  {
+    "Product_ID": "18-278-2383",
+    "Product_Name": "Gouda Cheese",
+    "Review_Text": "Gouda Cheese was not fresh. Disappointed.",
+    "Rating": 1,
+    "Review_Date": "2024-02-26",
+    "Customer_ID": "CUST177"
+  },
+  {
+    "Product_ID": "03-597-9488",
+    "Product_Name": "Buttermilk",
+    "Review_Text": "Love this Buttermilk. Will buy again.",
+    "Rating": 4,
+    "Review_Date": "2024-08-03",
+    "Customer_ID": "CUST751"
+  },
+  {
+    "Product_ID": "14-681-7035",
+    "Product_Name": "White Tea",
+    "Review_Text": "Bad quality White Tea. Won't buy again.",
+    "Rating": 2,
+    "Review_Date": "2024-09-30",
+    "Customer_ID": "CUST146"
+  }
+]
