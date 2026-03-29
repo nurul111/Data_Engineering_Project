@@ -235,7 +235,7 @@ To verify the pipeline execution, we have provided screenshots and examples of t
 **[View AI ML Insights](docs/AI_Insights_Demand_Stockout_Risk.png):** Dual Random Forest model outputs mapping Predicted Demand vs. Stockout Risk.
 
 
-**[View API Output Evidence](example/Screenshot_API.png):** The successful JSON payload response captured by our external client simulator.
+**[View API Output Evidence](docs/Screenshot_API.png):** The successful JSON payload response captured by our external client simulator.
 
 
 
