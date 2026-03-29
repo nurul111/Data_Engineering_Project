@@ -120,7 +120,8 @@ We have completed all the tasks in the evaluation rubric. Here are the details o
 
 
 ### Data Sharing & Data Product (25)
-**Data Contract & Automated Testing:** Implemented strict validation via `assert` statements to ensure zero null `Product_ID`s and no negative `Unit_Price`s. 🔗 
+
+**Data Contract & Automated Testing:** Implemented strict validation via `assert` statements to ensure zero null `Product_ID`s and no negative `Unit_Price`s. 
 
 **[View Test Script](test/test_data_quality.py)**
 
