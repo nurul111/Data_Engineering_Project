@@ -1,19 +1,62 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/gApaiRiE)
-# Data-driven Computing Architectures 2026 - final project
+# Data-Driven Project Report: Grocery Inventory Data Pipeline
 
-The entire submission should be included in this GitHub repository. This includes code, tests, code, etc. 
 
-There should be one or more examples in the folder `example/` of your pipeline implementation working. Include screenshots, etc., so the pipeline can be verified.
+**Course:** Data Driven Computing Architectures
 
-The entire contents of this file should be replaced with your own explanation of your project, and it should link to other files in the repository. We will not look through all files when grading, so make sure that everything is linked from here. 
+**Group Name:** Online10
 
-## Important
-- If you are doing the project by yourself, include your name in this file. 
 
-- If you are doing the project in a group, include the group name, group members, and an explanation of each member's contribution in this file. 
+### Team Members & Contributions
+**Group Member 01: Md Belayet Hossain**
 
-- The authors' contributions to the project must be supported by a clear history of commits to the repository. No commits = no points!
 
-- You will be graded not only on the technical implementation, but also on the overall layout and contents of your repository. This includes a logical structure, ease of navigation, and good utilization of images and other visual elements. 
+**Role:** Data Engineer (Infrastructure & ETL)
 
-Up-to-date information and clarifications will be provided on Moodle. This file will not be automatically updated.
+
+  **Contributions:** Set up the repository structure, implemented the Bronze and Silver layer ingestion pipelines (handling both CSV and JSON data), developed the ETL transformations (regex cleaning, schema evolution), and wrote the automated Data Contract testing scripts.
+
+
+**Group Member 02: Nurul Amin**
+
+
+  **Role:** Data Scientist / Analyst (ML, Serving & Visualization)
+
+
+  **Contributions:** Developed the Gold layer business aggregations, implemented the dual PySpark MLlib models (Demand Regressor and Stockout Classifier), built the Flask REST API for data sharing, and created the pipeline telemetry logging and dashboard visualizations.
+
+
+## AI Usage Declaration
+
+In accordance with course guidelines, we declare the following use of AI-based tools in this project:
+
+ **[Gemini]:** Used for sparring regarding data pipeline architecture ideas and for assistance in identifying bugs/syntax errors within the PySpark and Flask code.
+ 
+ **[Grammarly]:** Used to review and improve the language, grammar, and clarity of this README file.
+ 
+ **[Grok]:** Used to get final review (Rate) and check anything is missing or not.
+ 
+
+## Table of Contents
+1. [Project Overview](#1-project-overview)
+2. [Implemented Tasks & Rubric Fulfillment](#2-implemented-tasks--rubric-fulfillment)
+3. [Pipeline Architecture Flow](#3-pipeline-architecture-flow)
+4. [Data Schemas](#4-data-schemas)
+5. [Illustrative Examples & Proof of Work](#5-illustrative-examples--proof-of-work)
+6. [Repository Structure & Navigation](#6-repository-structure--navigation)
+
+
+
+
+
+
+## 1. Project Overview
+
+
+This project implements an end-to-end, production-grade data pipeline to manage, analyze, and serve grocery inventory data. The solution is built upon the **Medallion Architecture** (Bronze, Silver, Gold layers) utilizing **Apache Spark (PySpark)** and **Delta Lake** for robust, ACID-compliant data management.
+
+
+Our primary objective is to ingest raw inventory and review data, clean and enrich it through an automated ETL process, generate forward-looking intelligence using Machine Learning, and serve the final data products to external clients via a RESTful API.
+
+
+🔗 **[View Main Pipeline Code Here](code/Final_Project.ipynb)**
+
