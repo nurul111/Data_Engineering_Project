@@ -126,7 +126,9 @@ We have completed all the tasks in the evaluation rubric. Here are the details o
 
 **Data Product via API:** Deployed a background Flask server thread that serves the aggregated `product_performance` Gold table over HTTP.
 
-**External Sharing:** Successfully tested external retrieval using a `urllib` client. 🔗 **[View API Example](example/api_client_example.py)**
+**External Sharing:** Successfully tested external retrieval using a `urllib` client.
+
+**[View API Example](example/api_client_example.py)**
 
 
 ### Logging (5)
