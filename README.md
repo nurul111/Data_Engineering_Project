@@ -8,7 +8,7 @@
 
 ### Team Members & Contributions
 
-**Group Member 01: Md Belayet Hossain**
+**Group Member 01: Md Belayet Hossain (2402183)**
 
 
 **Role:** Data Engineer (Infrastructure & ETL)
@@ -18,7 +18,7 @@
 
 
 
-**Group Member 02: Nurul Amin**
+**Group Member 02: Nurul Amin (2402350)**
 
 
   **Role:** Data Scientist / Analyst (ML, Serving & Visualization)
