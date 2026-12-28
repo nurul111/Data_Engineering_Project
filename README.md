@@ -8,8 +8,6 @@ As per the course rules, we announce the use of AI tools in this project as:
 
  **[Grammarly]:** Used to check grammar and spelling of this README
 
- **[Grok]:** Used to rate and check if something is missing.
-
  
 
 ## Table of Contents
