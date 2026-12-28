@@ -1,13 +1,5 @@
 # Data-Driven Project Report: Grocery Inventory Data Pipeline
 
-## AI Usage Declaration
-
-As per the course rules, we announce the use of AI tools in this project as:
-
- **[Gemini]:** Used to discuss ideas about data pipeline architecture, and to help with finding bugs/syntax issues in PySpark and Flask code.
-
- **[Grammarly]:** Used to check grammar and spelling of this README
-
  
 
 ## Table of Contents
