@@ -18,8 +18,8 @@
 ## 1. Project Overview
 
 
-My solution consists of a production-grade data pipeline for managing, analysing and serving fresh grocery inventory data. The data architecture is based on the Medallion Architecture (Bronze, Silver, Gold layers) using Apache Spark (PySpark) and Delta Lake to manage data with ACID transactions.
-I aim to ingest grocery inventory and review data, clean and enrich it through automated Extract-Transform-Load (ETL) processing, produce predictive analytics with Machine Learning and export the data products to the clients through a RESTful API.
+The proposed solution consists of a production-grade data pipeline for managing, analysing and serving fresh grocery inventory data. The data architecture is based on the Medallion Architecture (Bronze, Silver, Gold layers) using Apache Spark (PySpark) and Delta Lake to manage data with ACID transactions.
+This project aims to ingest grocery inventory and review data, clean and enrich it through automated Extract-Transform-Load (ETL) processing, produce predictive analytics with Machine Learning and export the data products to the clients through a RESTful API.
 
 
 
