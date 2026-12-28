@@ -1,32 +1,5 @@
 # Data-Driven Project Report: Grocery Inventory Data Pipeline
 
-
-**Course:** Data Driven Computing Architectures
-
-**Group Name:** Online10
-
-
-### Team Members & Contributions
-
-**Group Member 01: Md Belayet Hossain (2402183)**
-
-
-**Role:** Data Engineer (Infrastructure & ETL)
-
-
-  **Contributions:** Created the repository structure and the Bronze and Silver layer ingestion pipelines (CSV and JSON), implemented the ETL transforms (regex, schema evolution) and automated the Data Contract testing scripts.
-
-
-
-**Group Member 02: Nurul Amin (2402350)**
-
-
-  **Role:** Data Scientist / Analyst (ML, Serving & Visualization)
-
-
-  **Contributions:** Created the Gold layer business aggregations, built the two PySpark MLlib models (Demand Regressor and Stockout Classifier), designed the Flask REST API to share data, and built the pipeline telemetry logging and dashboard visualizations.
-
-
 ## AI Usage Declaration
 
 As per the course rules, we announce the use of AI tools in this project as:
@@ -55,8 +28,8 @@ As per the course rules, we announce the use of AI tools in this project as:
 ## 1. Project Overview
 
 
-Our solution consists of a production-grade data pipeline for managing, analysing and serving fresh grocery inventory data. The data architecture is based on the Medallion Architecture (Bronze, Silver, Gold layers) using Apache Spark (PySpark) and Delta Lake to manage data with ACID transactions.
-We aim to ingest grocery inventory and review data, clean and enrich it through automated Extract-Transform-Load (ETL) processing, produce predictive analytics with Machine Learning and export the data products to our clients through a RESTful API.
+My solution consists of a production-grade data pipeline for managing, analysing and serving fresh grocery inventory data. The data architecture is based on the Medallion Architecture (Bronze, Silver, Gold layers) using Apache Spark (PySpark) and Delta Lake to manage data with ACID transactions.
+I aim to ingest grocery inventory and review data, clean and enrich it through automated Extract-Transform-Load (ETL) processing, produce predictive analytics with Machine Learning and export the data products to the clients through a RESTful API.
 
 
 
@@ -67,12 +40,11 @@ We aim to ingest grocery inventory and review data, clean and enrich it through 
 
 
 
-## 2. Implemented Tasks & Rubric Fulfillment
-
-We have completed all the tasks in the evaluation rubric. Here are the details of how the tasks were undertaken:
+## 2. Implemented Tasks
 
 
-### Data Ingestion (30)
+
+### Data Ingestion
 **Structured Data:** Batch ingestion of Grocery_Inventory_new_v1.csv using spark.read.csv().
 
 
@@ -84,7 +56,7 @@ We have completed all the tasks in the evaluation rubric. Here are the details o
 
 
 
-### Data Processing & Cleaning (15)
+### Data Processing & Cleaning 
 **ETL Implementation:** Preprocessed the Unit_Price column via dynamic removal of dollar ($) and comma using the regexp_replace function, and type casting to numeric.
 
 
@@ -93,7 +65,7 @@ We have completed all the tasks in the evaluation rubric. Here are the details o
 **Advanced Metadata (Schema Evolution):** Set Delta Lake's .option("mergeSchema", "true") during the write process for the Silver layer to automatically evolve the schema.
 
 
-### Architecture & Advanced Features (25)
+### Architecture & Advanced Features 
 **Medallion Architecture:** Rigorously separated the pipeline into /bronze_layer, /silver_layer and /gold_layer Delta tables.
 
 
@@ -110,7 +82,7 @@ We have completed all the tasks in the evaluation rubric. Here are the details o
 
 
 
-### Visualization & Dashboard (10)
+### Visualization & Dashboard 
 **Basic Visualization:** Created in-depth Seaborn/Matplotlib dashboards for Top 10 Sales, Warehouse Backorders and AI Stockout Risks.
 
 
@@ -119,7 +91,7 @@ We have completed all the tasks in the evaluation rubric. Here are the details o
 
 
 
-### Data Sharing & Data Product (25)
+### Data Sharing & Data Product 
 
 **Data Contract & Automated Testing:** Implemented strict validation via `assert` statements to ensure zero null `Product_ID`s and no negative `Unit_Price`s. 
 
@@ -132,7 +104,7 @@ We have completed all the tasks in the evaluation rubric. Here are the details o
 **[View API Example](example/api_client_example.py)**
 
 
-### Logging (5)
+### Logging 
 **Structured Logging & Error Handling:** Utilized Python's standard `logging` module (`logging.basicConfig`), wrapping pipeline executions in robust `try...except` blocks.
 
 
